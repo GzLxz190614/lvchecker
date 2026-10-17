@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.09.11-3",
+  "dataVersion": "2026.09.11-4",
   "region": "cn",
   "note": "国服缓和周期未完全公布。已知的填日期，未知的留 null（不猜）。每个门的开放日期与缓和周期各自独立，不共用。",
   "defaultLevel": 5,
@@ -166,7 +166,7 @@
         {
           "level": 5,
           "label": "5",
-          "from": null,
+          "from": "2026-10-22T07:00",
           "minDifficulty": "MASTER",
           "life": 300,
           "judges": [
@@ -179,7 +179,7 @@
         {
           "level": 4,
           "label": "4",
-          "from": null,
+          "from": "2026-10-26T07:00",
           "minDifficulty": "MASTER",
           "life": 1000,
           "judges": [
@@ -192,7 +192,7 @@
         {
           "level": 3,
           "label": "3",
-          "from": null,
+          "from": "2026-10-29T07:00",
           "minDifficulty": "MASTER",
           "life": 2000,
           "judges": [
@@ -205,7 +205,7 @@
         {
           "level": 2,
           "label": "2",
-          "from": null,
+          "from": "2026-11-02T07:00",
           "minDifficulty": "EXPERT",
           "life": 3000,
           "judges": [
@@ -218,7 +218,7 @@
         {
           "level": 1,
           "label": "1",
-          "from": null,
+          "from": "2026-11-05T07:00",
           "minDifficulty": "BASIC",
           "life": 3000,
           "judges": [
@@ -228,8 +228,7 @@
           ],
           "source": "user"
         }
-      ],
-      "note": "该门在国服尚未开放，开放日期与缓和周期都未公布，因此不填任何日期。"
+      ]
     },
     "amazon": {
       "levels": [

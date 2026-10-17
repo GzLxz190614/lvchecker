@@ -795,7 +795,7 @@ def build_linklevels() -> dict:
     gate_open: dict[str, str | None] = {
         "origin": RELEASE_OPEN,
         "air": RELEASE_OPEN,
-        "star": None,
+        "star": "2026-10-22T07:00",
         "amazon": None,
         "crystal": None,
         "paradise": None,

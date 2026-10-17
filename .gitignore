@@ -145,3 +145,4 @@ commitmsg.txt
 .commitmsg.tmp
 tools/msg_*.txt
 *_commitmsg.txt
+/.acl-recovery

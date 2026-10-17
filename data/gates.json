@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.09.11-6",
+  "dataVersion": "2026.09.11-7",
   "region": "cn",
   "gameVersion": "中二节奏 2027 (CN1.40)",
   "updatedAt": "2026-09-11",
@@ -113,7 +113,7 @@
         },
         "hasUltima": false
       },
-      "releaseDate": null,
+      "releaseDate": "2026-10-22T07:00",
       "releaseStatus": "notYetOpen",
       "conditionSource": "official",
       "releaseNote": "",
