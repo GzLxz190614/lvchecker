@@ -235,7 +235,7 @@
         {
           "level": 5,
           "label": "5",
-          "from": null,
+          "from": "2026-12-10T07:00",
           "minDifficulty": "MASTER",
           "life": 300,
           "judges": [
@@ -248,7 +248,7 @@
         {
           "level": 4,
           "label": "4",
-          "from": null,
+          "from": "2026-12-14T07:00",
           "minDifficulty": "MASTER",
           "life": 1000,
           "judges": [
@@ -261,7 +261,7 @@
         {
           "level": 3,
           "label": "3",
-          "from": null,
+          "from": "2026-12-17T07:00",
           "minDifficulty": "MASTER",
           "life": 2000,
           "judges": [
@@ -274,7 +274,7 @@
         {
           "level": 2,
           "label": "2",
-          "from": null,
+          "from": "2026-12-21T07:00",
           "minDifficulty": "EXPERT",
           "life": 3000,
           "judges": [
@@ -287,7 +287,7 @@
         {
           "level": 1,
           "label": "1",
-          "from": null,
+          "from": "2026-12-24T07:00",
           "minDifficulty": "BASIC",
           "life": 3000,
           "judges": [
@@ -297,8 +297,7 @@
           ],
           "source": "user"
         }
-      ],
-      "note": "该门在国服尚未开放，开放日期与缓和周期都未公布，因此不填任何日期。"
+      ]
     },
     "crystal": {
       "levels": [
