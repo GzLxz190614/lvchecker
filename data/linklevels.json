@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.09.11-4",
+  "dataVersion": "2026.09.11-5",
   "region": "cn",
   "note": "国服缓和周期未完全公布。已知的填日期，未知的留 null（不猜）。每个门的开放日期与缓和周期各自独立，不共用。",
   "defaultLevel": 5,
@@ -49,7 +49,7 @@
             "ATTACK",
             "MISS"
           ],
-          "source": "user"
+          "source": "official"
         },
         {
           "level": 3,
@@ -62,7 +62,7 @@
             "ATTACK",
             "MISS"
           ],
-          "source": "user"
+          "source": "official"
         },
         {
           "level": 2,
@@ -75,7 +75,7 @@
             "ATTACK",
             "MISS"
           ],
-          "source": "user"
+          "source": "official"
         },
         {
           "level": 1,
@@ -88,7 +88,7 @@
             "ATTACK",
             "MISS"
           ],
-          "source": "user"
+          "source": "official"
         }
       ]
     },
@@ -118,7 +118,7 @@
             "ATTACK",
             "MISS"
           ],
-          "source": "user"
+          "source": "official"
         },
         {
           "level": 3,
@@ -131,7 +131,7 @@
             "ATTACK",
             "MISS"
           ],
-          "source": "user"
+          "source": "official"
         },
         {
           "level": 2,
@@ -144,7 +144,7 @@
             "ATTACK",
             "MISS"
           ],
-          "source": "user"
+          "source": "official"
         },
         {
           "level": 1,
@@ -157,7 +157,7 @@
             "ATTACK",
             "MISS"
           ],
-          "source": "user"
+          "source": "official"
         }
       ]
     },
@@ -174,7 +174,7 @@
             "ATTACK",
             "MISS"
           ],
-          "source": "user"
+          "source": "official"
         },
         {
           "level": 4,
@@ -187,7 +187,7 @@
             "ATTACK",
             "MISS"
           ],
-          "source": "user"
+          "source": "official"
         },
         {
           "level": 3,
@@ -200,7 +200,7 @@
             "ATTACK",
             "MISS"
           ],
-          "source": "user"
+          "source": "official"
         },
         {
           "level": 2,
@@ -213,7 +213,7 @@
             "ATTACK",
             "MISS"
           ],
-          "source": "user"
+          "source": "official"
         },
         {
           "level": 1,
@@ -226,7 +226,7 @@
             "ATTACK",
             "MISS"
           ],
-          "source": "user"
+          "source": "official"
         }
       ]
     },
@@ -243,7 +243,7 @@
             "ATTACK",
             "MISS"
           ],
-          "source": "user"
+          "source": "official"
         },
         {
           "level": 4,
